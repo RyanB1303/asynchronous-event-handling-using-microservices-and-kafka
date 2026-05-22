@@ -1,0 +1,15 @@
+{
+  "EventMetadata": {
+    "EventID": "EV-PACK-01",
+    "EventName": "OrderPacked",
+    "EventTimestamp": "2026-05-22T10:07:00Z"
+  },
+
+  "EventBody": {
+    "orderId": "ORD-01",
+    "warehouseId": "WR-01",
+    "packageId": "PACK-01",
+    "packedBy": "SHP-01",
+    "readyForShipment": true
+  }
+}

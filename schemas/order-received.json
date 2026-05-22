@@ -1,0 +1,33 @@
+{
+  "EventMetadata": {
+    "EventID": "EV-ORD-01",
+    "EventName": "OrderReceived",
+    "EventTimestamp": "2026-05-22T10:00:00Z"
+  },
+
+  "EventBody": {
+    "orderId": "ORD-01",
+
+    "customer": {
+      "customerId": "CUST-01"
+    },
+
+    "products": [
+      {
+        "productCode": "ITEM-01",
+        "productName": "Mask in Box",
+        "quantity": 20,
+        "price": 5000
+      },
+      {
+        "productCode": "ITEM-02",
+        "productName": "Hand Gloves",
+        "quantity": 20,
+        "price": 2000
+      }
+    ],
+
+    "totalItems": 40,
+    "totalAmount": 140000
+  }
+}

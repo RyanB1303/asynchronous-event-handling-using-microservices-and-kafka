@@ -1,0 +1,19 @@
+{
+  "EventMetadata": {
+    "EventID": "EMAIL-01",
+    "EventName": "EmailNotificationRequested",
+    "EventTimestamp": "2026-05-22T10:08:00Z"
+  },
+
+  "EventBody": {
+    "recipient": "customer@email.com",
+
+    "subject": "Your order is ready",
+
+    "template": "ORDER_PACKED",
+
+    "variables": {
+      "orderId": "ORD-01"
+    }
+  }
+}

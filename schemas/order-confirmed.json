@@ -1,0 +1,13 @@
+{
+  "EventMetadata": {
+    "EventID": "EV-CONF-01",
+    "EventName": "OrderConfirmed",
+    "EventTimestamp": "2026-05-22T10:05:00Z"
+  },
+
+  "EventBody": {
+    "orderId": "ORD-01",
+    "confirmedBy": "EMP-01",
+    "confirmationStatus": "VALID"
+  }
+}
